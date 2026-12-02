@@ -1,0 +1,93 @@
+/* Add CSS styles for your web site here and use them in index.html. */
+:root {
+    --bg-color: #1c7ed8;
+    --heading-color: #f3f3f3;
+    --heading-2-color: #ffffff;
+    --footer-bg-color: #144aa9;
+}
+body {
+margin: 0px;
+padding: 0px;
+}
+
+html {
+    background-color: var(--bg-color);
+
+}
+h1 {
+    margin: 10px;
+    color: var(--heading-color)
+}
+h2 {
+    margin: 10px;
+    padding: 0;
+    box-sizing:border-box;
+    display: flexbox;
+    flex-direction: row;
+    justify-content: space-around;
+    color: var(--heading-2-color)
+}
+
+a {
+    text-decoration: blue;
+    color: white;
+}
+ul li {
+    list-style-type: decimal;
+}
+
+a:active {
+    color: rgb(181, 222, 255)
+}
+a:hover {
+    background-color: var(--footer-bg-color)
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+header {
+    margin: 0px;
+    background-color:var(--footer-bg-color)
+}
+nav {
+    height: 50px;
+}
+ul {
+    display:flex;
+    flex-direction: row;
+    justify-content: end;
+    /* outline: 1px solid red; */
+}
+/* Changed the font to a sans-serif
+   Changed the text to uppercase
+
+*/
+ul li {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-transform:uppercase;
+    list-style-type:none;
+    padding: 12px;
+}
+h3 {
+    margin: 5px;
+    padding: 0;
+    padding-top: 20px;
+    box-sizing:border-box;
+    display: flexbox;
+    flex-direction: row;
+    justify-content: space-around;
+    color: var(--heading-2-color)
+}
+p {
+    margin: 15px;
+    padding: 0;
+    box-sizing:border-box;
+    display: flexbox;
+    flex-direction: row;
+    justify-content: space-around;
+    color: var(--heading-2-color)
+}
